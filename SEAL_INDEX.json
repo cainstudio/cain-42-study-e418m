@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e418m-partition-recovery-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e418m-partition-recovery-2026-11-27/",
+   "decision_id": "fd_f0f7679e23d34ad5b3dcb8c6",
+   "ip_flagged": 0,
+   "merkle_root": "b6dda320438dc65e03fea260ac9e85a01293018015c17a515eaafe56e4a71777",
+   "seal_label": "OMEGA-000000567",
+   "seal_number": 567,
+   "sealed_at": "2026-11-27T13:29:02Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e418m_offline.py: exit 0 \u00b7 26/26 checks passed"
+  }
+ }
+}
